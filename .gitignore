@@ -1,0 +1,13 @@
+# Environment & secrets
+.env
+*.pem
+*.key
+
+# Logs & temp files
+*.log
+tmp/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
